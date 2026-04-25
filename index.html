@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Template</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="profile-header">
+            <div class="avatar-wrapper">
+                <img src="avatar.png" id="user-ava" class="circle" alt="" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="fallback circle" style="display:none">NO PHOTO</div>
+            </div>
+            <h1>[Username]</h1>
+            <p class="subtitle">[Job Title / Occupation]</p>
+        </div>
+
+        <div class="viewer">
+            <img src="placeholder.png" id="view-img" alt="Preview">
+            <p id="view-text">Select an item below to view details.</p>
+        </div>
+
+        <div class="menu">
+            <button onclick="changeTab('tab1')">Project One</button>
+            <button onclick="changeTab('tab2')">Project Two</button>
+        </div>
+
+        <footer>[Year] &copy; Template</footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
